@@ -1,0 +1,25 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Acerca de{% endblock %}
+
+{% block background %}{% load static %}{% static 'core/img/about-bg.jpg' %}{% endblock %}
+
+{% block headers %}
+<h1>Acerca de</h1>
+<span class="subheading">Biografía</span>
+{% endblock %}
+
+{% block content %}
+<div class="row"> 
+    <div class="col-lg-3 col-md-4 offset-lg-1">
+        <img class="img-fluid avatar" src="{% static 'core/img/avatar.jpg' %}" alt="">
+    </div>
+
+    <div class="col-lg-7 col-md-8">
+        <h2 class="section-heading">Uriel Antonio Ramos Osornio</h2>   
+        <p>Soy de CDMX y actualmente estudio Ingeniería en Redes Digitales. Me gusta mucho todo lo relacionado con informática, redes y tecnología en general.</p>
+        <p>Aún estoy aprendiendo y tomando experiencia, pero disfruto ayudar a otras personas con problemas básicos de computadoras, instalación de programas y temas de conectividad.</p>
+    </div>
+</div>
+
+{% endblock %}
